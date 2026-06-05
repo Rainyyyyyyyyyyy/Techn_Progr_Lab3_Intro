@@ -1,11 +1,10 @@
 #include "widget.h"
 #include "ui_widget.h"
 
-Widget::Widget(QWidget *parent)
+CalcusSquareWidget::CalcusSquareWidget(QWidget *parent)
     : QWidget(parent)
-    , ui(new Ui::Widget)
-{
-    this->setGeometry(100,100,200,100);
+   {
+    this->setGeometry(100,100,400,200);
     // Устанавливаем заголовок окна
     setWindowTitle("Task 2.7 Возведение в квадрат");
 
@@ -36,19 +35,19 @@ Widget::Widget(QWidget *parent)
     mainLayout->addLayout(buttonLayout);
 
     // Подключаем сигналы к слотам
-    connect(calcButton, &QPushButton::clicked, this, &Widget::calculate);
+    connect(calcButton, &QPushButton::clicked, this, &CalcusSquareWidget::calculate);
     connect(exitButton, &QPushButton::clicked, this, &QWidget::close);
 
-    ui->setupUi(this);
+    //ui->setupUi(this);
 }
 
-Widget::~Widget()
+CalcusSquareWidget::~CalcusSquareWidget()
 {
-    delete ui;
+    //delete ui;
 }
 
 // функция вычисления. Активируется по нажатию кнопки calcButton посредством слот-сигнала
-void Widget::calculate()
+void CalcusSquareWidget::calculate()
 {
     QString inputText = inputEdit->text();
 

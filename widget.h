@@ -9,11 +9,8 @@
 #include <QHBoxLayout>
 #include <QMessageBox>
 
-QT_BEGIN_NAMESPACE
-namespace Ui { class Widget; }
-QT_END_NAMESPACE
 
-class Widget : public QWidget
+class CalcusSquareWidget : public QWidget
 {
     Q_OBJECT
 
@@ -26,14 +23,12 @@ private:
     QPushButton *exitButton;
 
 public:
-    Widget(QWidget *parent = nullptr);
-    ~Widget();
+    CalcusSquareWidget(QWidget *parent = nullptr);
+    ~CalcusSquareWidget();
 
 private slots:
     void calculate();
     // void exitprogram(); // по нажатию на клавишу exit, но в Qt есть функция QWidget::close()
 
-private:
-    Ui::Widget *ui;
 };
 #endif // WIDGET_H
