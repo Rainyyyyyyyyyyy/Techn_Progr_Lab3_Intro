@@ -1,5 +1,8 @@
-#ifndef WIDGET_H
-#define WIDGET_H
+#ifndef COUNTER_H
+#define COUNTER_H
+
+
+
 
 #include <QWidget>
 #include <QLabel>
@@ -8,30 +11,6 @@
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QMessageBox>
-
-namespace CalcusSquare {
-class CalcusSquareWidget : public QWidget
-{
-    Q_OBJECT
-
-private:
-    QLabel *inputLabel;
-    QLineEdit *inputEdit;
-    QLabel *outputLabel;
-    QLineEdit *outputEdit;
-    QPushButton *calcButton;
-    QPushButton *exitButton;
-
-public:
-    CalcusSquareWidget(QWidget *parent = nullptr);
-    ~CalcusSquareWidget();
-
-private slots:
-    void calculate();
-    // void exitprogram(); // по нажатию на клавишу exit, но в Qt есть функция QWidget::close()
-
-};
-} // namespace CalcusSquare
 
 namespace Counter{
 class CounterWidget : public QWidget
@@ -61,4 +40,6 @@ private slots:
 };
 } // namespace Counter
 
-#endif // WIDGET_H
+
+
+#endif // COUNTER_H
