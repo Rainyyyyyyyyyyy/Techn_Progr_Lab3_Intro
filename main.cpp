@@ -1,4 +1,5 @@
-#include "widget.h"
+#include "Counter.h"
+#include "SquareCalc.h"
 
 #include <QApplication>
 
