@@ -10,6 +10,7 @@ CONFIG += c++17
 
 SOURCES += \
     Counter.cpp \
+    Drawing.cpp \
     SquareCalc.cpp \
     main.cpp
 
